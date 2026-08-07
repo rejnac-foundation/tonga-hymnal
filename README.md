@@ -2,7 +2,7 @@
 
 The repository contains all the 341 Kristu Mu Nyimbo hymnal lyrics in Sotho language also called Chitonga, Zambezi, or Lea Faka-Tonga.
 
-Disclosure: The lyrics were prepared on VideoPsalm Church Presentation software (open-source), exported in its native (.vpc) format, and extracted as (.Json) file.
+**Disclosure:** The lyrics were prepared on VideoPsalm Church Presentation software (open-source), exported in its native (.vpc) format, and extracted as (.Json) file.
 
 Kristu Mu Nyimbo is part of several other SDA music lyrics under refinement in different languages. 
 
@@ -23,4 +23,4 @@ Download VideoPsalm and follow these 3 steps to start projecting;
  
 You can as well submit corrections, donate or join our team for more updates.
  
-Prepared by sir enock and friends (https://rejnac.org). 
+Prepared by **sir enock** and friends (https://rejnac.org). 
