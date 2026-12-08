@@ -12,7 +12,7 @@ Enhancing Adventist worship in local languages.
 
 # Compilation
 
-Compiled: https://github.com/rejnac/compiled-hymnal
+Compiled: https://github.com/rejnac-foundation/compiled-hymnal
 
 # VideoPsalm 
 Download VideoPsalm (free) and follow these 3 steps to start projecting;
